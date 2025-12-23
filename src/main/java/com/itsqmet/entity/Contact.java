@@ -31,4 +31,71 @@ public class Contact {
     @Size(min = 10, max = 400)
     private String message;
 
+    public Contact() {
+    }
+
+    public Contact( String fullName, String email, String phone, String subject, String message) {
+        this.fullName = fullName;
+        this.email = email;
+        this.phone = phone;
+        this.subject = subject;
+        this.message = message;
+    }
+
+    public Contact(Long id, String fullName, String email, String phone, String subject, String message) {
+        this.id = id;
+        this.fullName = fullName;
+        this.email = email;
+        this.phone = phone;
+        this.subject = subject;
+        this.message = message;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public String getFullName() {
+        return fullName;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public String getSubject() {
+        return subject;
+    }
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public void setFullName(String fullName) {
+        this.fullName = fullName;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
+    }
+
+    public void setSubject(String subject) {
+        this.subject = subject;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
 }
